@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaconware Dashboard — Metrics</title>
+  <link rel="stylesheet" href="../components/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <header class="bw-header">
+    <div class="bw-brand"><a href="../index.html">Beaconware</a></div>
+    <nav class="bw-nav">
+      <a href="index.html">Devices</a>
+      <a href="map.html">Map</a>
+      <a href="metrics.html" class="active">Metrics</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <div class="bw-status" id="api-status">checking...</div>
+  </header>
+
+  <div class="bw-container">
+    <div class="bw-full">
+      <div class="bw-col">
+        <h2 class="bw-h2">Sensor Metrics</h2>
+        <div class="bw-toolbar">
+          <input type="text" id="metric-since" placeholder="Since (ISO-8601)" class="bw-input">
+          <input type="text" id="metric-until" placeholder="Until (ISO-8601)" class="bw-input">
+          <button id="refresh-metrics" class="bw-btn bw-btn-primary">Refresh</button>
+        </div>
+        <div class="bw-metrics" id="metrics-cards">
+        </div>
+        <h2 class="bw-h2" style="margin-top: 2rem;">Per-Device Metrics</h2>
+        <table class="bw-table">
+          <thead>
+            <tr>
+              <th>UUID</th>
+              <th>Temperature</th>
+              <th>Humidity</th>
+              <th>Motion Events</th>
+            </tr>
+          </thead>
+          <tbody id="metric-rows">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="../components/components.js"></script>
+  <script src="../js/metrics.js"></script>
+</body>
+</html>

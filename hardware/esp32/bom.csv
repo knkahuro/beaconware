@@ -1,0 +1,10 @@
+Qty,Part,Value_or_Model,Package,Optional,Notes
+1,ESP32-C3 SuperMini,ESP32-C3FH4,Module,No,Main MCU with onboard PCB/ceramic antenna and USB-C
+1,Bulk Capacitor,100uF-220uF 6.3V+ Low-ESR,Through-hole or SMD,No,Prevents BLE TX brown-outs on battery power
+1,Decoupling Capacitor,0.1uF 16V X7R,0603 or Through-hole,No,Place close to 3V3 and GND pins
+1,Schottky Diode,1N5819 or BAT54,DO-41 or SOT-23,Recommended,Prevents USB-C back-feeding non-rechargeable battery
+1,Battery Holder,CR2032 / 2xAAA / JST-PH 2-pin,Through-hole,If battery-powered,Omit for USB-powered beacons
+1,Tactile Push Button,6x6mm momentary,Through-hole,Yes,Config/wake button on GPIO 0 to GND
+1,Temp/Humidity Sensor,SHTC3 or Si7021 breakout,I2C module,Yes,Connects to GPIO 6 (SDA) and GPIO 7 (SCL)
+1,Accelerometer,LIS3DH breakout,I2C module,Yes,Connects to GPIO 6 (SDA) and GPIO 7 (SCL)
+2,Resistor,100k Ohm 1%,0603 or 1/4W,Yes,Voltage divider on GPIO 2 for LiPo battery sensing

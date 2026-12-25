@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaconware Settings</title>
+  <link rel="stylesheet" href="../components/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <header class="bw-header">
+    <div class="bw-brand"><a href="../index.html">Beaconware</a></div>
+    <nav class="bw-nav">
+      <a href="index.html">Devices</a>
+      <a href="map.html">Map</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="settings.html" class="active">Settings</a>
+    </nav>
+    <div class="bw-status" id="api-status">checking...</div>
+  </header>
+
+  <div class="bw-container">
+    <aside class="bw-sidebar-fill">
+      <div class="bw-col">
+        <h2 class="bw-h2">API Endpoint</h2>
+        <form id="api-base-form">
+          <input type="url" id="api-base-input" placeholder="http://localhost:8000/v1" class="bw-input" value="">
+          <button type="submit" class="bw-btn bw-btn-primary">Save</button>
+        </form>
+        <p class="bw-form-hint">
+          Base URL of your self-hosted Beacon.io or BAAS instance.
+        </p>
+
+        <h2 class="bw-h2" style="margin-top: 1.5rem;">API Key</h2>
+        <form id="api-key-form">
+          <input type="text" id="api-key" placeholder="Paste your API key" class="bw-input" value="">
+          <button type="submit" class="bw-btn bw-btn-primary">Save</button>
+        </form>
+        <p id="api-key-hint" class="bw-form-hint">
+          Create an API key in the BAAS dashboard or self-hosted Beacon.io instance.
+        </p>
+
+        <h2 class="bw-h2">Preferences</h2>
+        <form id="prefs-form">
+          <label class="bw-form-label">
+            <input type="checkbox" id="auto-refresh"> Auto-refresh device list (30s)
+          </label>
+          <label class="bw-form-label">
+            <input type="checkbox" id="notifications"> Enable proximity notifications
+          </label>
+          <button type="submit" class="bw-btn bw-btn-primary">Save preferences</button>
+        </form>
+
+        <h2 class="bw-h2">Danger zone</h2>
+        <button id="clear-data" class="bw-btn bw-btn-danger">Clear local data</button>
+        <p id="clear-hint" class="bw-form-hint">
+          Removes saved API key and preferences. Device data on the server is unaffected.
+        </p>
+      </div>
+    </aside>
+
+    <main class="bw-main">
+      <div class="bw-col">
+        <h2 class="bw-h2">Status</h2>
+        <div class="bw-card">
+          <p><strong>API endpoint:</strong> <code id="api-endpoint">http://localhost:8000/v1</code></p>
+          <p><strong>API status:</strong> <span id="settings-api-status">checking...</span></p>
+          <p><strong>Key saved:</strong> <span id="key-saved">No</span></p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../components/components.js"></script>
+  <script src="../js/settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaconware Dashboard — Map</title>
+  <link rel="stylesheet" href="../components/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <header class="bw-header">
+    <div class="bw-brand"><a href="../index.html">Beaconware</a></div>
+    <nav class="bw-nav">
+      <a href="index.html">Devices</a>
+      <a href="map.html" class="active">Map</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <div class="bw-status" id="api-status">checking...</div>
+  </header>
+
+  <div class="bw-container">
+    <main class="bw-main">
+      <div class="bw-col">
+        <h2 class="bw-h2">Map</h2>
+        <div id="map" style="height: 500px; width: 100%;"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="../components/components.js"></script>
+  <script src="../js/map.js"></script>
+</body>
+</html>

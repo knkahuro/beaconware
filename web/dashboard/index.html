@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaconware Dashboard — Devices</title>
+  <link rel="stylesheet" href="../components/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <header class="bw-header">
+    <div class="bw-brand"><a href="../index.html">Beaconware</a></div>
+    <nav class="bw-nav">
+      <a href="index.html" class="active">Devices</a>
+      <a href="map.html">Map</a>
+      <a href="metrics.html">Metrics</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <div class="bw-status" id="api-status">checking...</div>
+  </header>
+
+  <div class="bw-container">
+    <div class="bw-full">
+      <div class="bw-col">
+        <h2 class="bw-h2">Devices</h2>
+        <div class="bw-toolbar">
+          <input type="text" id="search" placeholder="Search devices..." class="bw-input">
+          <button id="refresh" class="bw-btn bw-btn-primary">Refresh</button>
+        </div>
+        <table class="bw-table">
+          <thead>
+            <tr>
+              <th>UUID</th>
+              <th>Major</th>
+              <th>Minor</th>
+              <th>RSSI</th>
+              <th>Battery</th>
+              <th>Last seen</th>
+            </tr>
+          </thead>
+          <tbody id="device-rows">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="../components/components.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>
